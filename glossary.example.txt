@@ -1,0 +1,8 @@
+Tripo = Tripo (3D model generation service; keep the name as is)
+リギング = rigging
+テクスチャ = texture
+リトポロジー = retopology
+メッシュ = mesh
+ポリゴン = polygon
+ボーン = bone
+ウェイト = weight painting
